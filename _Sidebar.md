@@ -1,4 +1,4 @@
-## 🟦 FabAgent
+## FabAgent
 
 [🏠 Home](Home)
 
