@@ -2,10 +2,10 @@
 
 반도체 fab의 공정 이상을 **탐지 → 원인 분석 → 영향 평가 → 대응 권고**로 잇는 멀티 에이전트 운영 플랫폼입니다. 현장 운영자가 알람을 클릭하면 4개의 LLM 에이전트가 협업해 약 60초 안에 원인·영향·즉시 조치를 산출합니다.
 
-- 🌐 라이브 데모: [heejJ-fabagent.hf.space](https://heejJ-fabagent.hf.space)
-- 💻 저장소: [FabAgentGroup/fabAgent](https://github.com/FabAgentGroup/fabAgent)
+- 라이브 데모: [heejJ-fabagent.hf.space](https://heejJ-fabagent.hf.space)
+- 저장소: [FabAgentGroup/fabAgent](https://github.com/FabAgentGroup/fabAgent)
 
-## 📖 백엔드 위키 목차
+## 백엔드 위키 목차
 
 ### 서비스 (Service)
 - [1. 서비스 개요 (Service Overview)](1.-서비스-개요)

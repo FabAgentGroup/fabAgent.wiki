@@ -1,6 +1,6 @@
 ## FabAgent
 
-[🏠 Home](Home)
+[Home](Home)
 
 ### 서비스
 - [1. 서비스 개요](1.-서비스-개요)
@@ -22,4 +22,4 @@
 - [B3. Observability](13.-ADR‐B3‐Observability)
 
 ---
-[💻 Repo](https://github.com/FabAgentGroup/fabAgent) · [🌐 Demo](https://heejJ-fabagent.hf.space)
+[Repo](https://github.com/FabAgentGroup/fabAgent) · [Demo](https://heejJ-fabagent.hf.space)
