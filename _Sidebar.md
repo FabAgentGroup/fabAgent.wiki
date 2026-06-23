@@ -21,5 +21,12 @@
 - [B2. CRAG Self‐correction](12.-ADR‐B2‐CRAG‐Self‐correction)
 - [B3. Observability](13.-ADR‐B3‐Observability)
 
+### 실무 고도화 (D12~D16)
+- [14. Tier 0 운영 레이어 & 4뷰](14.-Tier-0-운영-레이어)
+- [C1. 알람 트리아지·커몬낼리티](15.-ADR-C1-알람-트리아지와-커몬낼리티)
+- [C2. 리스크 정량 디스포지션](16.-ADR-C2-리스크-정량-디스포지션)
+- [C3. 예측형 RUL](17.-ADR-C3-예측형-RUL)
+- [C4. 신뢰·도입 레이어](18.-ADR-C4-신뢰-도입-레이어)
+
 ---
 [Repo](https://github.com/FabAgentGroup/fabAgent) · [Demo](https://heejJ-fabagent.hf.space)
